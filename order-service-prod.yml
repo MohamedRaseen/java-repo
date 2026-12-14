@@ -1,0 +1,15 @@
+global:
+  message: Hello to order service from Prod!!!
+server:
+  port: 8083
+message: Hello from order Prod
+datasource:
+  url: jdbc:mysql://localhost:3306/order_prod
+  driverClassName: com.mysql.cj.jdbc.Driver
+  username: root
+  password: 12345
+jpa:
+  hibernate:
+    ddl-auto: update
+    show-sql: true
+    

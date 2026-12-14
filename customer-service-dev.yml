@@ -1,7 +1,8 @@
 global:
   message: Hello to customer service from dev!!!
 server:
-  port:8082
+  port: 8082
+message: Hello from Dev!
 datasource:
   url: jdbc:mysql://localhost:3306/customer_dev
   driverClassName: com.mysql.cj.jdbc.Driver
